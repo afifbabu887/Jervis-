@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Jervis Agent</string>
+    <string name="accessibility_desc">Jervis uses accessibility to read screen state and perform authorized gestures.</string>
+</resources>
