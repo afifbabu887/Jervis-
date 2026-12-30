@@ -1,0 +1,21 @@
+{
+  "dry_run": true,
+  "allow_irreversible": false,
+  "ipc": { "host": "127.0.0.1", "port": 8765 },
+  "brain": {
+    "provider": "openai",
+    "model": "gpt-4o-mini",
+    "timeout_s": 30,
+    "max_retries": 2
+  },
+  "loop": {
+    "max_steps": 40,
+    "max_recover_attempts": 3,
+    "backoff_base_s": 1.5
+  },
+  "voice": {
+    "tts_enabled": true,
+    "tts_engine": "android_default",
+    "speak_thoughts": false
+  }
+}
