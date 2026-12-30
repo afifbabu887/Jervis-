@@ -1,3 +1,6 @@
+triggering:
+  events:
+    - push
 workflows:
   android-debug:
     name: Jervis Android Debug APK
