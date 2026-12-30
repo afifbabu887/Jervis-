@@ -1,5 +1,18 @@
-.gradle/
-build/
-local.properties
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+*.db
+*.sqlite
+.jervis_interrupt
+logs/
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
 *.iml
+# OS
 .DS_Store
